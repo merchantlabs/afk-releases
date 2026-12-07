@@ -1,25 +1,25 @@
 {
-  "version": "0.3.260",
+  "version": "0.3.261",
   "assets": {
     "darwin-amd64": {
-      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.260/afk-darwin-amd64.gz",
-      "sha256": "336d0fc13d94f42e5e1f9c6083e4feb0fb632ddb5d1eb81c2874a4bc1739c9c0"
+      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.261/afk-darwin-amd64.gz",
+      "sha256": "83f961338c12deead52df45e2e44ee8d7dd7851a9fffa00f49cf95f0356cee74"
     },
     "darwin-arm64": {
-      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.260/afk-darwin-arm64.gz",
-      "sha256": "e6b1fff6151f748d8dbc752c7844a6986dbed1d83720c11f21bed606bb2fd160"
+      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.261/afk-darwin-arm64.gz",
+      "sha256": "2d565f986acf5debb486dccc219542fa72ff518c09246e53e347d828bc55d122"
     },
     "linux-amd64": {
-      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.260/afk-linux-amd64.gz",
-      "sha256": "8a82aad4b1c0bbf2e1e5ba44e4de64851ac6d73b61ae09c4ea6e38cd4fc3c401"
+      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.261/afk-linux-amd64.gz",
+      "sha256": "f4ebeceb839e032f2d51eedfc9768daf9e9e1995cd8055eb3581f46b5aebf335"
     },
     "linux-arm64": {
-      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.260/afk-linux-arm64.gz",
-      "sha256": "9e3e3cce306c82942058463d7fdb4e2fe67d9475c17d844b2c8952a18943332b"
+      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.261/afk-linux-arm64.gz",
+      "sha256": "ee969950df8cc3cfad7e88458421a4b99d7ae6f5396afe2ce7a8c8d456ac6277"
     },
     "windows-amd64": {
-      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.260/afk-windows-amd64.exe.gz",
-      "sha256": "20137400541dd06e2b5baaa843c2fc35c6d3b474a9d5c990169a0bc73c62b3ac"
+      "url": "https://github.com/merchantlabs/afk-releases/releases/download/v0.3.261/afk-windows-amd64.exe.gz",
+      "sha256": "f740fc62188e3a6d20f69d98d3477a3ef3c0ffb28fca47f02c19b3154bb8c3d2"
     }
   }
 }
