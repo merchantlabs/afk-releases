@@ -17,6 +17,7 @@ uname_s="$(uname -s)"
 case "$uname_s" in
   Darwin) OS=darwin ;;
   Linux) OS=linux ;;
+  MINGW*|MSYS*|CYGWIN*) OS=windows ;;
   *) echo "install.sh: unsupported OS $uname_s" >&2; exit 1 ;;
 esac
 
@@ -28,6 +29,10 @@ case "$uname_m" in
 esac
 
 KEY="$OS-$ARCH"
+
+# Windows runs only a file named *.exe.
+BIN_NAME=afk
+[ "$OS" = windows ] && BIN_NAME=afk.exe
 
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
@@ -76,9 +81,9 @@ case "$FILE" in
   *) cp "$WORK/$FILE" "$WORK/afk-bin" ;;
 esac
 chmod +x "$WORK/afk-bin"
-mv "$WORK/afk-bin" "$DEST_DIR/afk"
+mv "$WORK/afk-bin" "$DEST_DIR/$BIN_NAME"
 
-echo "afk $VERSION installed to $DEST_DIR/afk"
+echo "afk $VERSION installed to $DEST_DIR/$BIN_NAME"
 
 # A curl | sh child can't change its parent shell's PATH, so once $DEST_DIR
 # is missing from PATH there are two separate jobs: make future terminals
@@ -147,7 +152,7 @@ if [ -z "${AFK_NO_SETUP:-}" ] && ( : < "$TTY_DEV" ) 2>/dev/null; then
   # Full path: this shell's PATH does not include $DEST_DIR yet. Not exec:
   # that would skip the EXIT trap that removes $WORK.
   rc=0
-  "$DEST_DIR/afk" install < "$TTY_DEV" || rc=$?
+  "$DEST_DIR/$BIN_NAME" install < "$TTY_DEV" || rc=$?
   exit "$rc"
 fi
 echo "Then run: afk install"
